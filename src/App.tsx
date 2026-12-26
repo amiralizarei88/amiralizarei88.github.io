@@ -19,11 +19,6 @@ function shouldPlayIntroInitially(): boolean {
   if (typeof window === 'undefined') return false;
   if (prefersReducedMotionNow()) return false;
   if (window.location.hash && window.location.hash.length > 1) return false;
-  try {
-    if (sessionStorage.getItem('az-intro-seen') === '1') return false;
-  } catch {
-    // storage unavailable — allow intro
-  }
   return true;
 }
 
