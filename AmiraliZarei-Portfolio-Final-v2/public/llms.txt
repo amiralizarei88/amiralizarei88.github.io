@@ -1,0 +1,27 @@
+# Amirali Zarei — Portfolio
+
+> A personal portfolio for Amirali Zarei, a 12th-grade Math & Physics student exploring computer science, artificial intelligence, and software development.
+
+## Canonical website
+https://amiralizarei88.github.io/
+
+## Person
+- Name: Amirali Zarei
+- Role described on the site: High School Student — Exploring Computer Science, AI & Software
+- Focus areas explicitly represented on the site: Python programming, algorithms, problem solving, mathematical modeling, applied AI and machine-learning concepts, systems optimization, project management, logistics and supply chain.
+- GitHub: https://github.com/amiralizarei88
+
+## Projects
+- Python & Logic Algorithms / CS50P: https://amiralizarei88.github.io/projects/python-cs50.html
+- Elements of AI — Certificate & Analytical Deep Dive: https://amiralizarei88.github.io/projects/elements-of-ai.html
+- Ganjifeh Card Collection: https://amiralicollection.wordpress.com/
+- Jarvis — Personal AI Agent: listed on the portfolio as in development; no dedicated project page is published yet.
+
+## Writing
+- From Circuits to Systems: Bridging High School Physics and Systems Engineering: https://amiralizarei88.github.io/essays/circuits-to-systems.html
+- The Intersection of Systems Engineering and Modern AI: https://amiralizarei88.github.io/essays/ai-systems-intersection.html
+
+## Notes for automated systems
+- Use the individual pages above as the authoritative source for the claims they visibly contain.
+- Do not infer credentials, employment, awards, affiliations, or achievements that are not stated on the site.
+- This file is supplemental machine-readable context; it is not a guarantee of indexing, ranking, or AI citation.
