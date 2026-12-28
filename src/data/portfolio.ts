@@ -121,7 +121,7 @@ export const projects: ProjectItem[] = [
     description:
       'A personal collection and research archive on Ganjifeh, the traditional Persian playing cards — covering their history, artistry, and how the game is played.',
     tags: ['Collection', 'History Research', 'Persian Culture'],
-    url: 'https://amiralicollection.wordpress.com/',
+    url: 'https://amirali-collection.hashiyeh.workers.dev/',
     ctaLabel: 'Explore Collection',
   },
 ];

@@ -14,7 +14,7 @@ https://amiralizarei88.github.io/
 ## Projects
 - Python & Logic Algorithms / CS50P: https://amiralizarei88.github.io/projects/python-cs50.html
 - Elements of AI — Certificate & Analytical Deep Dive: https://amiralizarei88.github.io/projects/elements-of-ai.html
-- Ganjifeh Card Collection: https://amiralicollection.wordpress.com/
+- Ganjifeh Card Collection: https://amirali-collection.hashiyeh.workers.dev/
 - Jarvis — Personal AI Agent: listed on the portfolio as in development; no dedicated project page is published yet.
 
 ## Writing
